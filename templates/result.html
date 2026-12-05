@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Product Analysis Result</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='result.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <h1>ProductPen</h1>
+    </header>
+
+    <section class="result-section">
+
+        <div class="result-card">
+
+            <h2>Product Analysis Report</h2>
+
+            <div class="detail-box">
+                <h3>Product Name</h3>
+                <p>{{ product_name }}</p>
+            </div>
+
+            <div class="detail-box">
+                <h3>Product Category</h3>
+                <p>{{ product_category }}</p>
+            </div>
+
+            <div class="detail-box">
+                <h3>Analysis Result</h3>
+
+                <div class="result-content">
+                    {{ analysis_result | safe }}
+                </div>
+            </div>
+
+            <div class="button-container">
+                <a href="{{ url_for('analyze') }}">
+                    <button class="analyze-btn">
+                        Analyze Another Product
+                    </button>
+                </a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <h3>Designed By Jeevan Santosh</h3>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Home</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='home.css') }}">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>ProductPen</h1>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <ul>
+            <li><a href="{{ url_for('home') }}">Home</a></li>
+            <li><a href="{{ url_for('about') }}">About</a></li>
+            <li><a href="{{ url_for('analyze') }}">Analyze Product</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h2>Welcome to ProductPen</h2>
+
+        <p>
+            ProductPen is an AI-powered retail product intelligence platform.
+            Analyze products, discover features, identify target audiences,
+            understand market positioning, and generate professional product
+            reports instantly.
+        </p>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+
+        <h2>Why Choose ProductPen?</h2>
+
+        <div class="feature-container">
+
+            <div class="feature-card">
+                <h3>Product Analysis</h3>
+                <p>Generate detailed AI-powered product reports instantly.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Feature Extraction</h3>
+                <p>Identify key product features and specifications automatically.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Target Audience</h3>
+                <p>Understand who the product is best suited for.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Competitor Analysis</h3>
+                <p>Discover similar products available in the market.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Marketing Content</h3>
+                <p>Create product descriptions and promotional content.</p>
+            </div>
+
+            <div class="feature-card">
+                <h3>Retail Recommendations</h3>
+                <p>Get AI-generated stocking and sales recommendations.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Workflow Section -->
+    <section class="workflow">
+
+        <h2>How ProductPen Works</h2>
+
+        <div class="steps">
+
+            <div class="step">
+                <h3>1</h3>
+                <p>Enter Product Name</p>
+            </div>
+
+            <div class="step">
+                <h3>2</h3>
+                <p>Select Product Category</p>
+            </div>
+
+            <div class="step">
+                <h3>3</h3>
+                <p>AI-Powered Analysis</p>
+            </div>
+
+            <div class="step">
+                <h3>4</h3>
+                <p>Receive Detailed Product Report</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Call To Action -->
+    <section class="hero">
+        <h2>Ready to Analyze Your Product?</h2>
+
+        <p>
+            Generate comprehensive product insights, competitor analysis,
+            feature extraction, and retail recommendations with the power of AI.
+        </p>
+
+        <br>
+
+        <a href="{{ url_for('analyze') }}">
+            <button class = "cta-button">
+                Start Analysis
+            </button>
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <h3>Designed By Jeevan Santosh</h3>
+    </footer>
+
+</body>
+
+</html>

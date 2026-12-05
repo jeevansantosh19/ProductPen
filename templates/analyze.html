@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Analyze Product</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='analyze.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <h1>ProductPen</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="{{ url_for('home') }}">Home</a></li>
+            <li><a href="{{ url_for('about') }}">About</a></li>
+        </ul>
+    </nav>
+
+    <section class="form-section">
+
+        <h1>Analyze Product</h1>
+
+        <form action="{{ url_for('analyze') }}" method="POST">
+
+            <label for="product_name">Product Name:</label>
+            <input type="text" id="product_name" name="product_name" required>
+
+            <label for="product_category">Product Category:</label>
+
+            <select id="product_category" name="product_category" required>
+
+                <option value="">-- Select Category --</option>
+
+                <option value="Electronics">Electronics</option>
+                <option value="Smartphones">Smartphones</option>
+                <option value="Laptops">Laptops</option>
+                <option value="Tablets">Tablets</option>
+                <option value="Wearables">Wearables</option>
+
+                <option value="Home Appliances">Home Appliances</option>
+                <option value="Kitchen Appliances">Kitchen Appliances</option>
+
+                <option value="Fashion">Fashion</option>
+                <option value="Men Clothing">Men Clothing</option>
+                <option value="Women Clothing">Women Clothing</option>
+                <option value="Footwear">Footwear</option>
+
+                <option value="Beauty">Beauty & Personal Care</option>
+                <option value="Health">Health & Wellness</option>
+
+                <option value="Books">Books</option>
+                <option value="Sports">Sports & Fitness</option>
+
+                <option value="Toys">Toys & Games</option>
+
+                <option value="Furniture">Furniture</option>
+                <option value="Home Decor">Home Decor</option>
+
+                <option value="Groceries">Groceries</option>
+                <option value="Food & Beverages">Food & Beverages</option>
+
+                <option value="Automotive">Automotive</option>
+                <option value="Pet Supplies">Pet Supplies</option>
+
+                <option value="Gaming">Gaming</option>
+                <option value="Gaming">Other</option>
+
+            </select>
+
+            <input type="submit" value="Analyze Product">
+
+        </form>
+
+    </section>
+
+    <footer>
+        <h3>Designed By Jeevan Santosh</h3>
+    </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>About</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='about.css') }}">
+</head>
+
+<body>
+
+    <header>
+        <h1>ProductPen</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="{{ url_for('home') }}">Home</a></li>
+            <li><a href="{{ url_for('about') }}">About</a></li>
+            <li><a href="{{ url_for('analyze') }}">Analyze Product</a></li>
+        </ul>
+    </nav>
+
+    <section class="hero">
+        <h2>About ProductPen</h2>
+
+        <p>
+            ProductPen is an AI-powered retail product intelligence platform
+            that helps businesses, retailers, marketers, and consumers gain
+            valuable insights about products using Generative AI.
+        </p>
+    </section>
+
+    <section class="about-content">
+
+        <div class="about-card">
+            <h2>Our Vision</h2>
+
+            <p>
+                To revolutionize product research by making intelligent
+                product analysis accessible, fast, and reliable for everyone.
+            </p>
+        </div>
+
+        <div class="about-card">
+            <h2>Our Mission</h2>
+
+            <p>
+                ProductPen aims to simplify retail decision-making through
+                AI-driven product intelligence, helping users understand
+                products better and make informed choices.
+            </p>
+        </div>
+
+        <div class="about-card">
+            <h2>Why ProductPen?</h2>
+
+            <p>
+                Product research can be time-consuming and complex. ProductPen
+                automates the process by generating comprehensive product
+                reports, market insights, and retail recommendations within
+                seconds.
+            </p>
+        </div>
+
+    </section>
+
+    <section class="tech-stack">
+
+        <h2>Technology Stack</h2>
+
+        <div class="tech-container">
+
+            <div class="tech-card">
+                <h3>Python</h3>
+                <p>Backend Development</p>
+            </div>
+
+            <div class="tech-card">
+                <h3>Flask</h3>
+                <p>Web Framework</p>
+            </div>
+
+            <div class="tech-card">
+                <h3>Generative AI</h3>
+                <p>Product Intelligence Engine</p>
+            </div>
+
+            <div class="tech-card">
+                <h3>HTML & CSS</h3>
+                <p>User Interface Design</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="developer">
+
+        <h2>Developer</h2>
+
+        <p>
+            ProductPen was designed and developed by
+            <strong>Jeevan Santosh</strong> as a Generative AI project
+            focused on retail product analysis and intelligent reporting.
+        </p>
+
+    </section>
+
+    <footer>
+        <h3>Designed By Jeevan Santosh</h3>
+    </footer>
+
+</body>
+
+</html>
